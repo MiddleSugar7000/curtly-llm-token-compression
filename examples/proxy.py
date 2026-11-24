@@ -11,6 +11,7 @@ client = OpenAI(
     api_key=os.environ["CURTLY_API_KEY"],
 )
 
+# Forward chat completion request through Curtly gateway with upstream provider routing metadata
 resp = client.chat.completions.create(
     model="gpt-4o",
     messages=[{"role": "user", "content": "Explain what a token bucket rate limiter does."}],
