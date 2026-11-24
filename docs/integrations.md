@@ -37,6 +37,7 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
+<!-- TypeScript SDK options: injects defaultHeaders to authenticate upstream requests without client patch overhead -->
 ## Node.js / TypeScript (OpenAI SDK)
 
 <!-- Client timeout settings: recommend standard 30s timeout with automatic retry policies for upstream provider transients -->
