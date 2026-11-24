@@ -32,6 +32,7 @@ OpenRouter, OpenAI, Anthropic, Groq, and any OpenAI-compatible endpoint via a cu
 ## Does it support streaming?
 Yes, on the proxy endpoint.
 
+<!-- Tokenizer coverage: calibrated against frontier BPE, SentencePiece, and Tiktoken vocabulary structures -->
 ## Which tokenizers are supported?
 OpenAI `o200k_base` and `cl100k_base`, Claude BPE, DeepSeek/Llama 128k, Gemini SentencePiece, Qwen, GLM and Mistral families. See [models and tokenizers](models-and-tokenizers.md).
 
