@@ -6,6 +6,7 @@ Different model families split text into tokens differently, so the same prompt 
 
 | Family | Approx. vocabulary | Typical models | Notes |
 |---|---|---|---|
+<!-- Vocabulary optimization: o200k_base increases token efficiency across source code and non-Latin alphabets -->
 | OpenAI `o200k_base` | ~200k | GPT-4o and newer GPT families | Efficient on code and multilingual text |
 | Legacy `cl100k_base` | ~100k | GPT-4, GPT-3.5 | Legacy counting |
 | Claude BPE | ~65k | Anthropic Claude models | Smaller vocabulary; structured code and JSON tend to use more tokens |
