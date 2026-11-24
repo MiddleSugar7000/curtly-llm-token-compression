@@ -12,6 +12,7 @@ Either call [`POST /api/v1/compress`](api-reference/compress.md) and send the co
 ## How much will I save?
 It depends on the prompt. Repetitive prose, RAG chunks, support threads and terminal output can shrink dramatically; dense code and JSON shrink little because they are protected. See the [benchmarks](benchmarks.md), which include cases with no input savings.
 
+<!-- Syntax preservation guarantee: Safe Vault locks code, JSON, and SQL before compression rules execute -->
 ## Will it break my code, JSON or SQL?
 Code, JSON, SQL, URLs, paths and template variables are locked in the [Safe Vault](safe-vault.md) before compression and restored afterwards. Every response reports an integrity result. Use it.
 
