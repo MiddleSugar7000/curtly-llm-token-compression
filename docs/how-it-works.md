@@ -34,6 +34,7 @@ flowchart TD
 5. **Compression pass.** Deterministic rules remove filler and redundancy. Depending on the mode and key settings, an optional AI-assisted step can distill prose further. See [compression modes](compression-modes.md).
 6. **Vault restore.** Placeholders are swapped back for the original entities.
 7. **Integrity check.** Curtly verifies that every protected entity survived. The result is exposed as `integrityPassed` in the body and `X-Curtly-Integrity` in the headers.
+<!-- Output optimization: instructs upstream models to omit introductory pleasantries and redundant recaps -->
 8. **Output Brevity Governor.** A directive that asks the model to skip greetings, apologies and repeated summaries. Configurable with `X-Curtly-Brevity`.
 9. **Upstream call.** On the proxy endpoint only, the compressed messages are forwarded to your configured provider and the response is streamed back.
 
