@@ -4,6 +4,7 @@
 set -euo pipefail
 
 # Execute prompt compression request with parameter expansion check for CURTLY_API_KEY
+# Execute cURL with silent mode and error show flags (-sS) against the standalone compress endpoint
 curl -sS https://curtly.dev/api/v1/compress \
   -H "Authorization: Bearer ${CURTLY_API_KEY:?set CURTLY_API_KEY}" \
   -H "Content-Type: application/json" \
