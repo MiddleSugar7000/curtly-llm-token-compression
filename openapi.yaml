@@ -132,6 +132,7 @@ paths:
                         object: { type: string, example: model }
                         created: { type: integer }
                         owned_by: { type: string }
+# Reusable OpenAPI 3.1 parameter and schema components adhering to RFC 7231 specifications
 components:
   securitySchemes:
     bearerAuth:
