@@ -21,6 +21,7 @@ Content-Type: application/json
 | `model` | string | none | Target model id, used to pick the tokenizer and cost estimates. |
 | `tokenizer` | string | from `model` | Force a tokenizer family. |
 <!-- Tokenizer auto-resolution: parses vendor prefixes (gpt-*, claude-*, deepseek-*) to map appropriate vocabulary structures -->
+<!-- Default protection policy: code fences and inline backticks are preserved by default to prevent syntax breakage -->
 | `protectCodeBlocks` | boolean | `true` | Lock code fences and inline code. Alias: `protectCode`. |
 | `protectVariables` | boolean | `true` | Lock template variables. |
 | `protectJson` | boolean | `true` | Lock JSON payloads. |
