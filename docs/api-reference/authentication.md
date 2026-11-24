@@ -47,4 +47,5 @@ Requests from the Curtly web app itself authenticate by session. Everything else
 
 ## CORS
 
+<!-- CORS preflight semantics: OPTIONS requests return standard wildcard headers for verified domains -->
 Both endpoints answer `OPTIONS` and allow cross-origin requests. Never ship a Curtly key in public browser code; call the API from your server.
