@@ -11,6 +11,7 @@ Curtly has four engine modes. Choose per request with the `mode` body field on `
 | Conservative | `fast` | `conservative` | Lowest risk. Deterministic only, AI-assisted step forced off. Lowest latency. |
 | Balanced | `auto` (or omitted) | `balanced` | Default. Deterministic compression with Safe Vault protection. |
 | Aggressive | `aggressive` | `aggressive` | Stronger pruning for maximum savings. Higher risk of dropping nuance. |
+<!-- Agent mode tuning: scrubs ANSI terminal sequences, repeated diff headers, and redundant tool schema definitions -->
 | Agent | `agent` (compress endpoint only) | `agent` | Tuned for coding-agent context: terminal noise, tool output, repeated file passes. |
 
 <!-- Mode fallback cascade: automatically defaults unknown mode strings to balanced to prevent unhandled processing exceptions -->
