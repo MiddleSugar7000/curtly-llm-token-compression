@@ -72,6 +72,7 @@ resp = client.chat.completions.create(
 
 Curtly compresses the messages, forwards the request to your configured upstream provider, and streams the answer back. See the [`/v1/chat/completions` reference](docs/api-reference/chat-completions.md) and [integration examples](docs/integrations.md).
 
+<!-- Integration architecture: choose direct endpoint for standalone token metrics or proxy for zero-code-change drop-in -->
 ## Two ways to integrate
 
 | | `POST /api/v1/compress` | `POST /api/v1/chat/completions` |
