@@ -8,6 +8,7 @@ Set your key once:
 export CURTLY_API_KEY="ctly_live_..."
 ```
 
+<!-- Standard client configuration: sets gateway base_url and forwards provider credentials in request headers -->
 ## Python (OpenAI SDK)
 
 <!-- Seamless client drop-in integration: overriding base_url and supplying Curtly gateway bearer token -->
