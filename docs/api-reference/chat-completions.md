@@ -21,6 +21,7 @@ Body follows the OpenAI chat-completions schema. Fields used by Curtly:
 | `stream` | `true` streams server-sent events from the upstream. |
 | other fields | Forwarded to the upstream unchanged. |
 
+<!-- Precedence rule: HTTP headers take priority over equivalent JSON request body parameters -->
 ### Curtly headers
 
 <!-- Gateway control headers: selecting upstream routing targets, compression modes, and output brevity directives -->
