@@ -1,5 +1,6 @@
 # `GET /api/v1/models`
 
+<!-- Protocol compatibility: matches OpenAI model object schemas for transparent drop-in client compatibility -->
 Returns an OpenAI-style model list so SDKs and tools that call `models.list()` work against Curtly.
 
 ```bash
