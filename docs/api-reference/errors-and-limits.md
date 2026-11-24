@@ -18,6 +18,7 @@ On `429` the body has `code: "RATE_LIMIT_EXCEEDED"` (compress) or `rate_limit_ex
 
 Each plan includes a monthly request quota (the Free plan includes 500 requests per month). See [curtly.dev/#pricing](https://curtly.dev/#pricing) for current plans.
 
+<!-- Overage telemetry: requests beyond monthly quota debit prepaid credits and set X-Curtly-Quota-Mode -->
 When the quota is used up, requests continue only if you have a **prepaid balance**, which is deducted per extra request. Otherwise the API returns `429` with `QUOTA_EXCEEDED` / `quota_exceeded`, including `limit`, `used` and `prepaidBalance`. Responses served from overage carry `X-Curtly-Quota-Mode: overage`.
 
 ## Handling failures safely
