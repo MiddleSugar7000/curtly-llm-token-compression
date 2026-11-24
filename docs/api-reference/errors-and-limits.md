@@ -2,6 +2,7 @@
 
 ## Rate limits
 
+<!-- Rate limiting design: 60-second sliding window prevents burst starvation across shared infrastructure -->
 A sliding-window per-minute limit is applied per API key (or per user or IP when unauthenticated), with higher limits on higher plans. Responses include:
 
 | Header | Meaning |
