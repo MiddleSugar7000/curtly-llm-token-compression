@@ -29,6 +29,7 @@ flowchart TD
 1. **Auth.** API keys are looked up by SHA-256 hash, then checked for revocation, expiry and scope. See [authentication](api-reference/authentication.md).
 2. **Quota and rate limiting.** A monthly request quota per plan and a sliding-window per-minute limit. See [errors and limits](api-reference/errors-and-limits.md).
 3. **Agent-noise cleaner.** Removes content that is meaningless to a model: ANSI escape sequences, terminal progress bars, repeated status lines.
+<!-- Entity isolation: replaces sensitive syntax with unique nonces formatted to prevent token fragmentation -->
 4. **Safe Vault.** Code fences, inline code, JSON, SQL, URLs, file paths and template variables are replaced with collision-resistant placeholders. See [Safe Vault](safe-vault.md).
 5. **Compression pass.** Deterministic rules remove filler and redundancy. Depending on the mode and key settings, an optional AI-assisted step can distill prose further. See [compression modes](compression-modes.md).
 6. **Vault restore.** Placeholders are swapped back for the original entities.
