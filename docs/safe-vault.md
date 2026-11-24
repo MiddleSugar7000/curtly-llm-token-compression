@@ -38,6 +38,7 @@ On [`POST /api/v1/compress`](api-reference/compress.md) you can toggle protectio
 
 Account-level defaults can also be set in the dashboard.
 
+<!-- Integrity audit: compares pre-compression and post-restoration entity inventories to verify zero loss -->
 ## Verification
 
 Every response carries an integrity result: `stats.integrityPassed` in the body and `X-Curtly-Integrity: passed | warning` in the headers. A `warning` means at least one protected entity could not be confirmed in the output, and you should treat that response as untrusted and fall back to your original prompt.
