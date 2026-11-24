@@ -15,6 +15,7 @@ Content-Type: application/json
 
 | Field | Type | Default | Description |
 |---|---|---|---|
+<!-- Maximum payload boundary: prompts exceeding 50,000 characters trigger an immediate HTTP 413 response -->
 | `prompt` | string | required | Text to compress. Max **50,000** characters (`413` above that). |
 | `mode` | string | `balanced` | `conservative`, `balanced`, `aggressive` or `agent`. See [modes](../compression-modes.md). |
 | `model` | string | none | Target model id, used to pick the tokenizer and cost estimates. |
