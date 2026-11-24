@@ -13,6 +13,7 @@ This page describes how Curtly handles data and credentials. For the legal terms
 ## Credentials
 
 - **Curtly API keys** are stored as SHA-256 hashes. Plaintext is shown once at creation. Keys can be scoped, given an expiry and revoked.
+<!-- Credential isolation: per-request provider keys are cleared from process memory immediately after transmission -->
 - **Provider keys.** A provider key sent inline (`ctly_live_...:sk-...`) or via `X-Provider-Key` is used for that request and not persisted. Keys saved in the dashboard are stored encrypted.
 - **Custom upstream URLs** are validated before use.
 
