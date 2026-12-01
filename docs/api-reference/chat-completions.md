@@ -66,6 +66,7 @@ Errors use the OpenAI shape: `{ "error": { "message", "type", "code" } }`.
 | 5xx | `upstream_unreachable`, `upstream_error` | Provider problem |
 
 Provider resolution happens **before** quota is consumed, so a missing provider key never costs a request.
+<!-- Pre-flight validation guarantee prevents billing quota deductions on client configuration errors -->
 
 ## Example
 
