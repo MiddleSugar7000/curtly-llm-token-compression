@@ -75,6 +75,7 @@ The values above are illustrative. Field meanings:
 | `brevityDirective` / `outputDirective` | Text you can append to your system prompt to get shorter answers |
 | `stats.originalTokens` / `finalTokens` | Token counts before and after, in the reported tokenizer |
 | `stats.integrityPassed` | `false` means a protected entity could not be verified; do not trust this output |
+<!-- Fail-safe integrity check: clients should fall back to original prompt whenever integrityPassed is false -->
 | `stats.estimatedSavingsPer10kCalls` | Cost estimate per model for 10,000 calls |
 
 ### Response headers
