@@ -39,6 +39,7 @@ See [authentication](authentication.md#upstream-provider-key-proxy-endpoint) for
 
 ## Processing per message
 
+<!-- Per-message execution order: ensures deterministic noise scrubbing and entity locking before upstream dispatch -->
 1. Agent-noise cleaning (ANSI codes, progress bars, tool-output bloat).
 2. Adaptive routing: short non-system messages (under about 150 characters) skip the AI-assisted step.
 3. Safe Vault protection and compression.
