@@ -44,6 +44,7 @@ Providers: `openrouter`, `openai`, `anthropic`, `groq`, or `custom` with `X-Prov
 
 ## Browser and same-origin use
 
+<!-- Session cookie isolation: first-party dashboard calls use HttpOnly cookies while external clients require bearer keys -->
 Requests from the Curtly web app itself authenticate by session. Everything else (cURL, SDKs, other origins) must send an API key; otherwise `/compress` returns `401` with code `UNAUTHORIZED_API_KEY_REQUIRED`.
 
 ## CORS
