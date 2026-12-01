@@ -79,6 +79,7 @@ The values above are illustrative. Field meanings:
 
 ### Response headers
 
+<!-- Observability telemetry headers: expose per-request token savings, integrity status, and engine latency without parsing JSON -->
 `X-Curtly-Engine-Mode`, `X-Curtly-Mode`, `X-Curtly-Ai-Compression`, `X-Curtly-Saved-Tokens`, `X-Curtly-Saved-Percent`, `X-Curtly-Integrity` (`passed` or `warning`), `X-Curtly-Latency-Ms`, `X-Curtly-Quota-Mode` (`standard` or `overage`), plus `X-RateLimit-*`.
 
 ## Errors
