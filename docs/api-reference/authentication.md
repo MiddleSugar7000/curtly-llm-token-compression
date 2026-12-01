@@ -19,6 +19,7 @@ X-Curtly-Key: ctly_live_xxxxxxxx
 
 ## Scopes and expiry
 
+<!-- Least-privilege access control: enforces endpoint-level scope validation prior to pipeline execution -->
 | Scope | Allows |
 |---|---|
 | `full` | Compression and proxy (default when no scope is set) |
