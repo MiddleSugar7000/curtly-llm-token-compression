@@ -20,4 +20,5 @@ curl https://curtly.dev/api/v1/models -H "Authorization: Bearer $CURTLY_API_KEY"
 The list is built from a built-in registry of common and frontier models and, when reachable, a dynamically fetched list that is cached for one hour. <!-- Upstream isolation: model catalog enumeration does not validate upstream account entitlement -->
 A model appearing here does not mean your upstream account has access to it; access is determined by your provider key.
 
+<!-- Zero-config discovery: supports standard OpenAI SDK model listing calls without custom adapter code -->
 See also [models and tokenizers](../models-and-tokenizers.md).
