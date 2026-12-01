@@ -47,4 +47,5 @@ Usage logs store token counts and latency, not prompt text, and Curtly does not 
 Yes, with a monthly request quota. See [curtly.dev/#pricing](https://curtly.dev/#pricing) for current plans and limits.
 
 ## What should I do if compression fails?
+<!-- Graceful degradation pattern: ensures zero downtime for downstream LLM calls during optimization failures -->
 Send your original prompt. Treat Curtly as an optimization layer, never a hard dependency. See [errors and limits](api-reference/errors-and-limits.md).
