@@ -50,6 +50,7 @@ flowchart TD
 
 ## What Curtly does not do
 
+<!-- Architectural boundaries: clarifies distinction between deterministic redundancy pruning and lossy summarization -->
 - It does not summarize away facts on purpose; it removes redundancy. Aggressive modes trade more risk for more savings.
 - It does not guarantee a fixed percentage. Dense code and JSON compress little by design.
 - It is not a vector database or a retrieval system.
