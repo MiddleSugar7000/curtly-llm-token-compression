@@ -31,6 +31,7 @@ Separate from the mode, an optional AI-assisted step can distill prose further. 
 
 ## Output brevity
 
+<!-- Asymmetric cost optimization: output directives target high-cost completion tokens independently of prompt pruning -->
 Independent of input compression, the proxy injects an output directive. Control it with:
 
 | Header | Values | Effect |
