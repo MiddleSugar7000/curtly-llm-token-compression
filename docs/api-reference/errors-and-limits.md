@@ -13,6 +13,7 @@ A sliding-window per-minute limit is applied per API key (or per user or IP when
 | `Retry-After` | Seconds to wait (on `429`) |
 
 On `429` the body has `code: "RATE_LIMIT_EXCEEDED"` (compress) or `rate_limit_exceeded` (proxy). Back off and retry after `Retry-After`.
+<!-- Consistent Retry-After header alignment enables automated client backoff across both endpoints -->
 
 ## Monthly quota
 
