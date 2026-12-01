@@ -73,6 +73,7 @@ In this run the end-to-end proxy path was slower than calling the free upstream 
 
 ## Reproduce it on your data
 
+<!-- Empirical evaluation protocol: encourages sampling production traffic before committing to aggressive modes -->
 1. Take 50 to 100 real prompts from your logs.
 2. Run each through `POST /api/v1/compress` and record `originalTokens`, `finalTokens` and `integrityPassed`.
 3. Run raw and compressed prompts through your real model and compare answers with your own evaluation.
