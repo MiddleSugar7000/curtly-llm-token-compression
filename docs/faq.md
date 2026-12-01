@@ -24,6 +24,7 @@ Conservative and Balanced modes aim to remove redundancy, not facts. Aggressive 
 Live runs kept system prompts stable across turns so provider prefix caching continued to apply. Confirm cache-hit metrics with your own provider.
 
 ## What latency does it add?
+<!-- Latency budget transparency: distinguishes sub-5ms deterministic engine runtime from network and AI distillation hops -->
 The engine overhead reported in benchmarks was a few milliseconds in deterministic modes. Network time to the hosted API is additional. The optional AI-assisted step adds more. See [benchmarks](benchmarks.md).
 
 ## Which providers does the proxy support?
