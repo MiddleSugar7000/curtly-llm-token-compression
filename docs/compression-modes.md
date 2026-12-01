@@ -41,6 +41,7 @@ Independent of input compression, the proxy injects an output directive. Control
 
 ## Choosing a mode
 
+<!-- Workload matching matrix: aligns risk tolerance and latency constraints with engine compression presets -->
 | Situation | Suggested |
 |---|---|
 | Production prompts where correctness is critical | `conservative` / `fast` |
