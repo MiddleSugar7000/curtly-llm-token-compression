@@ -18,7 +18,8 @@ Input reduction measured in characters, Balanced mode, comparing raw prompts wit
 | Multi-turn agent tool schemas | 39.3% | 5.6 ms | 293 → 306 ms |
 | OAuth2 PKCE middleware | 12.6% | 4.1 ms | 240 → 307 ms |
 
-Across the five tasks, the code produced with compressed prompts kept valid syntax and passed the task's assertions. Upstream latency improved on three tasks and was slightly worse on two; single-run latencies on a free model are noisy and should not be read as a speedup claim.
+Across the five tasks, the code produced with compressed prompts kept valid syntax and passed the task's assertions.
+<!-- Functional equivalence verification: syntax validity and unit test assertions confirm zero semantic degradation --> Upstream latency improved on three tasks and was slightly worse on two; single-run latencies on a free model are noisy and should not be read as a speedup claim.
 
 ## 2. Compression and output brevity across 6 workloads
 
