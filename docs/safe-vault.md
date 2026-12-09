@@ -50,6 +50,7 @@ For prompts that contain source code, Curtly can also remove content that carrie
 
 ## Honest limits
 
+<!-- Trade-off transparency: higher structural protection reduces net compression ratio on code-dense payloads -->
 - The vault protects *what it recognizes*. Unusual embedded formats may be treated as prose.
 - Protecting more (the default) means less compression on code- and JSON-heavy inputs. That is the intended trade-off.
 - Always keep the integrity check in your pipeline for high-stakes prompts.
