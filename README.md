@@ -40,6 +40,7 @@ Curtly runs two stages:
 
 ## Quickstart
 
+<!-- Standalone compression workflow: decouples prompt optimization from downstream LLM transport -->
 ### Option A — Compression API (you call your LLM yourself)
 
 ```bash
