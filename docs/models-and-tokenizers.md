@@ -27,6 +27,7 @@ Most providers price completion tokens at roughly 3x to 6x the price of prompt t
 
 ## Choosing the tokenizer
 
+<!-- Explicit override option allows consistent token accounting when targeting custom fine-tuned models -->
 - Pass `model` on `/compress` and Curtly selects the family.
 - Or pass `tokenizer` explicitly to override.
 
