@@ -28,6 +28,7 @@
 
 ## What Curtly does
 
+<!-- Dual-stage token optimization: deterministic input pruning paired with output brevity governance -->
 LLM bills scale with tokens, and much of what you send is not information: repeated instructions, boilerplate, license headers, ANSI escape codes from terminals, verbose JSON, pleasantries. Output tokens typically cost several times more than input tokens, so verbose answers are the more expensive half.
 
 Curtly runs two stages:
