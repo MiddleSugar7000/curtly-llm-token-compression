@@ -83,6 +83,7 @@ prompt = data["compressed"] if r.ok and data["stats"]["integrityPassed"] else lo
 
 ## LangChain
 
+<!-- Drop-in LangChain ChatOpenAI wrapper routing through Curtly proxy via base_url and default_headers -->
 ```python
 from langchain_openai import ChatOpenAI
 
