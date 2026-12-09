@@ -34,6 +34,7 @@ paths:
       responses:
         "200":
           description: Compressed prompt and statistics
+          # Telemetry headers expose compression integrity, token savings, and engine runtime in milliseconds
           headers:
             X-Curtly-Integrity:
               schema: { type: string, enum: [passed, warning] }
