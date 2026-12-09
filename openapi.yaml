@@ -176,6 +176,7 @@ components:
         brevityDirective: { type: string }
         outputDirective: { type: string }
         outputSavingsEstimate: { type: object, additionalProperties: true }
+        # Granular token accounting breakdown, active tokenizer identifier, and integrity verification result
         stats:
           type: object
           properties:
