@@ -65,6 +65,7 @@ If you saved your provider key in the Curtly dashboard, omit the `X-Provider*` h
 
 ## Compression only (any language)
 
+<!-- Fail-safe client pattern: falls back to original prompt on network error or integrityPassed === false -->
 Call `/compress`, then send `compressed` to any model yourself:
 
 ```python
