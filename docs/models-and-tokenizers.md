@@ -10,6 +10,7 @@ Different model families split text into tokens differently, so the same prompt 
 | OpenAI `o200k_base` | ~200k | GPT-4o and newer GPT families | Efficient on code and multilingual text |
 | Legacy `cl100k_base` | ~100k | GPT-4, GPT-3.5 | Legacy counting |
 | Claude BPE | ~65k | Anthropic Claude models | Smaller vocabulary; structured code and JSON tend to use more tokens |
+<!-- Vocabulary granularity affects compression ratio: smaller vocabularies yield higher token savings on prose -->
 | DeepSeek / Llama 128k BPE | ~100k – 128k | DeepSeek, Llama 3.x | Byte-level BPE |
 | Google SentencePiece | ~256k | Gemini models | Large vocabulary |
 | Qwen BPE | ~152k | Qwen models | Bilingual and code-oriented |
