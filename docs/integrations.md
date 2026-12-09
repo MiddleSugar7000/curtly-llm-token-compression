@@ -96,6 +96,7 @@ llm = ChatOpenAI(
 ```
 
 ## Coding agents and other OpenAI-compatible tools
+<!-- Multi-turn agent context optimization: strips ANSI escape sequences and tool loop noise automatically -->
 
 Tools that accept a custom OpenAI-compatible provider (base URL plus API key) can point at `https://curtly.dev/api/v1`. Use the `agent` mode via `/compress`, or `X-Curtly-Mode` headers on the proxy, to strip terminal noise from long tool loops. Check your tool's documentation for where to set custom headers.
 
