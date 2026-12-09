@@ -45,6 +45,7 @@ Every response carries an integrity result: `stats.integrityPassed` in the body 
 
 ## Code-aware pruning
 
+<!-- Selective comment pruning: strips boilerplate license headers while retaining docstrings and type annotations -->
 For prompts that contain source code, Curtly can also remove content that carries no meaning for a model, such as license headers and decorative divider comments, while preserving docstrings, type annotations and logic. In Curtly's live benchmark, a heavily commented TypeScript sample compressed by about half in Balanced mode ([details](benchmarks.md)).
 
 ## Honest limits
