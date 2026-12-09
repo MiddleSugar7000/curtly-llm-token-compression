@@ -28,6 +28,7 @@ This page describes how Curtly handles data and credentials. For the legal terms
 
 ## Recommendations for your side
 
+<!-- Defense-in-depth checklist: server-side key isolation, least-privilege scoping, and prompt hygiene -->
 - Keep Curtly and provider keys server-side; never embed them in client code.
 - Use the narrowest scope and shortest expiry that works.
 - Keep the integrity check in your pipeline and fall back to the original prompt on `warning` or on errors.
