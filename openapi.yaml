@@ -88,6 +88,7 @@ paths:
             schema:
               type: object
               required: [messages]
+              # Preserve arbitrary OpenAI/provider fields (temperature, tools, response_format) during proxy passthrough
               additionalProperties: true
               properties:
                 model: { type: string }
