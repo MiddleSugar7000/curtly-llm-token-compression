@@ -134,6 +134,7 @@ paths:
                         owned_by: { type: string }
 # Reusable OpenAPI 3.1 parameter and schema components adhering to RFC 7231 specifications
 components:
+  # Global HTTP Bearer authentication scheme supporting ctly_live_ keys and inline provider pairs
   securitySchemes:
     bearerAuth:
       type: http
