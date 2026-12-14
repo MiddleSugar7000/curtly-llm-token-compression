@@ -20,5 +20,6 @@
 - [FAQ](docs/faq.md)
 - [OpenAPI spec](openapi.yaml)
 
+<!-- Primary canonical endpoints for service onboarding and API key provisioning -->
 ## Links
 - Website: https://curtly.dev
