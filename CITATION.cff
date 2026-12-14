@@ -1,3 +1,4 @@
+# Citation File Format (CFF) 1.2.0 metadata for academic and technical referencing
 cff-version: 1.2.0
 message: "If you reference Curtly documentation, please cite it as below."
 title: "Curtly: LLM prompt compression API and token optimization proxy (documentation)"
