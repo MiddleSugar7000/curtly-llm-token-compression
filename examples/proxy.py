@@ -13,6 +13,7 @@ client = OpenAI(
 
 # Forward chat completion request through Curtly gateway with upstream provider routing metadata
 resp = client.chat.completions.create(
+    # Target upstream model identifier forwarded by Curtly after prompt compression
     model="gpt-4o",
     messages=[{"role": "user", "content": "Explain what a token bucket rate limiter does."}],
     # Forward upstream credentials and compression engine directives via request headers
