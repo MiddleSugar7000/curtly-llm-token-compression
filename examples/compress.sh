@@ -7,6 +7,7 @@ set -euo pipefail
 # Execute cURL with silent mode and error show flags (-sS) against the standalone compress endpoint
 curl -sS https://curtly.dev/api/v1/compress \
   -H "Authorization: Bearer ${CURTLY_API_KEY:?set CURTLY_API_KEY}" \
+  # Explicitly declare JSON payload encoding for server-side body parser
   -H "Content-Type: application/json" \
   -d '{
     # Prompt payload: uncompressed text, balanced optimization mode, and target model tokenizer profile
