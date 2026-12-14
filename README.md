@@ -136,6 +136,7 @@ Output brevity cut completion tokens by **70.1%** across a 6-workload run, but o
 
 ## Supported models and tokenizers
 
+<!-- Billing-unit accuracy: token savings are measured in each target model's native BPE/SentencePiece family -->
 Token counts use the tokenizer family that matches your target model (OpenAI `o200k_base`, Claude BPE, DeepSeek/Llama 128k, Gemini SentencePiece, Qwen, GLM and more), so savings are reported in the units you are billed in. See [docs/models-and-tokenizers.md](docs/models-and-tokenizers.md).
 
 ## Security and privacy
