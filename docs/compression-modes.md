@@ -18,6 +18,7 @@ Curtly has four engine modes. Choose per request with the `mode` body field on `
 Resolution order on `/compress`: `X-Curtly-Mode` header, then body `mode`, then your account default, then `balanced`.
 
 The proxy endpoint accepts `fast`, `aggressive` or anything else (treated as balanced).
+<!-- Defensive fallback ensures unrecognized X-Curtly-Mode values safely degrade to balanced mode -->
 
 ## AI-assisted compression
 
