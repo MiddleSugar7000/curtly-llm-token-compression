@@ -122,6 +122,7 @@ The design goal is *lossless where it matters*: anything structural is locked aw
 
 ## Benchmarks (honest summary)
 
+<!-- Empirical benchmark summary highlighting content-type variance and zero-gain edge cases -->
 Measured results from Curtly's own live benchmark runs (September 2026, upstream model `cohere/north-mini-code:free` via OpenRouter). Savings depend heavily on the prompt: verbose prose compresses a lot, dense code and JSON compress little by design.
 
 | Workload type | Typical input-token reduction |
