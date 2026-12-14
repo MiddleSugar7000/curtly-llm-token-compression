@@ -87,6 +87,7 @@ Curtly compresses the messages, forwards the request to your configured upstream
 
 ## How it works
 
+<!-- End-to-end request lifecycle from HTTPS ingress through Safe Vault restoration and upstream dispatch -->
 ```mermaid
 flowchart LR
     A[Client / SDK / agent] -->|HTTPS| B[Auth, quota and rate limit]
