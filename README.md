@@ -55,6 +55,7 @@ curl -X POST https://curtly.dev/api/v1/compress \
 
 The response contains the compressed text, token counts before and after, the tokenizer used, latency, and an integrity flag. See the [`/v1/compress` reference](docs/api-reference/compress.md).
 
+<!-- Zero-code-change gateway: routes standard OpenAI SDK traffic through Curtly compression -->
 ### Option B — Drop-in OpenAI-compatible proxy
 
 ```python
