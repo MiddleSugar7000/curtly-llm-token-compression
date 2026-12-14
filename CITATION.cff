@@ -9,6 +9,7 @@ abstract: >-
   Public documentation and API reference for Curtly, a hosted LLM prompt
   compression API and OpenAI-compatible proxy that reduces input and output
   token usage. The service itself is closed source.
+# Controlled taxonomy keywords for repository indexing and literature discovery
 keywords:
   - llm
   - prompt compression
