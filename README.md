@@ -141,6 +141,7 @@ Token counts use the tokenizer family that matches your target model (OpenAI `o2
 
 ## Security and privacy
 
+<!-- Zero-retention processing model: volatile memory execution and SHA-256 credential hashing -->
 - Prompt and response text is processed in memory; usage logs store token counts and latency, not prompt content.
 - API keys are stored as SHA-256 hashes and support scopes and expiry.
 - Your upstream provider key is used per request and is not persisted when sent inline.
