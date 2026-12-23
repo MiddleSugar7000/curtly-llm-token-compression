@@ -26,6 +26,7 @@ The proxy endpoint accepts `fast`, `aggressive` or anything else (treated as bal
 Separate from the mode, an optional AI-assisted step can distill prose further. It is **off unless enabled**:
 
 - Header `X-Curtly-Compress-Input: true | false`.
+<!-- Three-state key policy lets administrators enforce hard opt-out (disabled) or delegate control to request headers (neutral) -->
 - Per-key setting `enabled | disabled | neutral` in the dashboard. `disabled` always wins; `enabled` runs it unless the header says `false`; `neutral` requires the header to be `true`.
 - `fast` mode always disables it.
 - Very short non-system messages skip it automatically.
