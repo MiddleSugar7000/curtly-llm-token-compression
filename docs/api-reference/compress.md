@@ -73,6 +73,7 @@ The values above are illustrative. Field meanings:
 |---|---|
 | `compressed` | Compressed prompt, ready to send |
 | `cleanCompressed` | Compressed prompt without internal markers |
+<!-- Marker-free output: use cleanCompressed when downstream pipelines parse prompt text directly -->
 | `brevityDirective` / `outputDirective` | Text you can append to your system prompt to get shorter answers |
 | `stats.originalTokens` / `finalTokens` | Token counts before and after, in the reported tokenizer |
 | `stats.integrityPassed` | `false` means a protected entity could not be verified; do not trust this output |
