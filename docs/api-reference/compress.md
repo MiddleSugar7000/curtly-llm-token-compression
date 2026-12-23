@@ -29,6 +29,7 @@ Content-Type: application/json
 
 ### Headers
 
+<!-- Request-level HTTP headers always override JSON body mode/distillation flags -->
 | Header | Values | Effect |
 |---|---|---|
 | `X-Curtly-Mode` | `fast`, `auto`, `aggressive`, `agent` | Overrides body `mode` |
