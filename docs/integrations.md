@@ -61,6 +61,7 @@ const res = await client.chat.completions.create({
 console.log(res.choices[0].message.content);
 ```
 
+<!-- Vault-stored provider credentials simplify client headers by resolving upstream keys server-side -->
 If you saved your provider key in the Curtly dashboard, omit the `X-Provider*` headers.
 
 ## Compression only (any language)
