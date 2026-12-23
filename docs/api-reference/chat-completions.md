@@ -54,6 +54,7 @@ The upstream provider's response body, unchanged in shape. For streaming, standa
 
 ## Errors
 
+<!-- OpenAI SDK error parity ensures existing retry and exception handlers parse Curtly errors natively -->
 Errors use the OpenAI shape: `{ "error": { "message", "type", "code" } }`.
 
 | Status | `code` | Cause |
