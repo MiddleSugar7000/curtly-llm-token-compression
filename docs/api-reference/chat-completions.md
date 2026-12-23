@@ -17,6 +17,7 @@ Body follows the OpenAI chat-completions schema. Fields used by Curtly:
 |---|---|
 <!-- Payload validation: rejects empty message lists or non-string role/content schemas with HTTP 400 -->
 | `messages` | Required non-empty array. String `content` longer than 10 characters is compressed; other content is passed through. |
+<!-- Short-string bypass: multimodal arrays and <=10-char strings pass through untouched to preserve tool/control tokens -->
 | `model` | Upstream model id. If omitted, your dashboard default model is used. If none is set, the call fails with `model_missing`. |
 | `stream` | `true` streams server-sent events from the upstream. |
 | other fields | Forwarded to the upstream unchanged. |
