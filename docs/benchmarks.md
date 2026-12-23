@@ -8,6 +8,7 @@ These are results from Curtly's own benchmark harness, published here with their
 
 <!-- Coding benchmark suite: measuring character reduction, gateway latency, and downstream test suite pass rates -->
 <!-- Measurement methodology: raw character counts versus token counts across multiple BPE vocabularies -->
+<!-- Character delta serves as a tokenizer-independent proxy in Section 1; see Section 2 for BPE token metrics -->
 Input reduction measured in characters, Balanced mode, comparing raw prompts with Curtly-processed prompts.
 
 | Task | Char reduction | Gateway latency | Upstream latency, raw → Curtly |
