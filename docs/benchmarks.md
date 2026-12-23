@@ -36,6 +36,7 @@ Mixed workloads (coding, RAG, support, DevOps, JSON extraction, security audit),
 | Completion-token reduction | **70.1%** |
 | Prompt-token reduction | **about 0%** (net, in this run) |
 
+<!-- Savings attribution: Output Brevity Governor drives net reductions when input prompts are already high-density -->
 Read this carefully: in this run nearly all of the savings came from **shorter answers**, not from shorter prompts. Some prompts were already dense, and adding the brevity directive offset small input savings. Per-workload prompt savings ranged from 0% to 43%.
 
 Multi-tokenizer view of *prompt* reduction on the same workloads (deterministic engine only):
