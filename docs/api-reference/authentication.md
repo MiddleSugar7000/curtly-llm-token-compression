@@ -7,6 +7,7 @@ Base URL: `https://curtly.dev/api/v1`
 <!-- One-way hash architecture: API keys are salted and hashed via SHA-256 before disk storage -->
 Create keys in the [Curtly dashboard](https://curtly.dev/dashboard). Keys start with `ctly_live_`. The plaintext key is shown once at creation; Curtly stores only a SHA-256 hash.
 
+<!-- Dual-header support: accepts standard Bearer tokens or custom X-Curtly-Key when Authorization is reserved -->
 Send the key in either header:
 
 ```http
