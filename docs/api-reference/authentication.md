@@ -41,6 +41,7 @@ Each key also has an AI-compression setting (`enabled`, `disabled`, `neutral`), 
 2. **Inline in the bearer value**, separated by a colon: `Authorization: Bearer ctly_live_xxx:sk-or-yyy`.
 3. **Per request header**: `X-Provider-Key: sk-...`.
 
+<!-- Automatic provider routing: infers upstream vendor from key prefix when X-Provider is omitted -->
 Providers: `openrouter`, `openai`, `anthropic`, `groq`, or `custom` with `X-Provider-Base-Url`. Select with `X-Provider: <id>`; otherwise Curtly infers it from the key prefix (`sk-or-` OpenRouter, `sk-ant-` Anthropic, `gsk_` Groq, otherwise OpenAI). A key sent inline or per request is used for that call and is not persisted.
 
 ## Browser and same-origin use
