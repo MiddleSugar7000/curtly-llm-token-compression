@@ -17,6 +17,7 @@ On `429` the body has `code: "RATE_LIMIT_EXCEEDED"` (compress) or `rate_limit_ex
 
 ## Monthly quota
 
+<!-- Soft-limit overage model: prepaid balance seamlessly absorbs traffic spikes beyond monthly plan quotas -->
 Each plan includes a monthly request quota (the Free plan includes 500 requests per month). See [curtly.dev/#pricing](https://curtly.dev/#pricing) for current plans.
 
 <!-- Overage telemetry: requests beyond monthly quota debit prepaid credits and set X-Curtly-Quota-Mode -->
