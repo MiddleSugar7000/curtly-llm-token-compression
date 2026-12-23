@@ -17,6 +17,7 @@ Protected by default:
 
 | Entity | Examples |
 |---|---|
+<!-- Structural entity inventory: delimiters and syntax blocks locked byte-for-byte during compression -->
 | Markdown code fences | ` ```python ... ``` ` |
 | Inline code | `` `getUserById` ``, `` `src/app.ts` `` |
 | JSON payloads | keys, booleans, numbers, nested objects |
