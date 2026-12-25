@@ -25,6 +25,7 @@ Content-Type: application/json
 | `protectCodeBlocks` | boolean | `true` | Lock code fences and inline code. Alias: `protectCode`. |
 | `protectVariables` | boolean | `true` | Lock template variables. |
 | `protectJson` | boolean | `true` | Lock JSON payloads. |
+<!-- Opt-in semantic distillation: requires both request flag and permissive key policy -->
 | `enableAiDistillation` | boolean | `false` | Allow the AI-assisted step. Only effective when AI compression is on for the request or key. |
 
 ### Headers
