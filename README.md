@@ -102,6 +102,7 @@ flowchart LR
 
 The design goal is *lossless where it matters*: anything structural is locked away before text compression runs and restored byte-for-byte afterwards. Read the full [architecture overview](docs/how-it-works.md).
 
+<!-- Complete technical reference index covering architecture, Vault, APIs, and security -->
 ## Documentation
 
 | Topic | Link |
