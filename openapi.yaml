@@ -88,6 +88,7 @@ paths:
         required: true
         content:
           application/json:
+            # OpenAI chat-completions request envelope with required non-empty messages array
             schema:
               type: object
               required: [messages]
