@@ -38,6 +38,7 @@ Curtly runs two stages:
 | **1. Input compression** | Strips filler and redundancy from prompts, RAG chunks and agent context while *vaulting* code, JSON, SQL, URLs and template variables so they are never touched (the [Safe Vault](docs/safe-vault.md)). | Input tokens |
 | **2. Output Brevity Governor** | Adds a concise-answer directive so the model skips greetings, apologies and repeated summaries. Levels: `lite`, `full`, `ultra`, `off`. | Output tokens |
 
+<!-- Two integration paths: standalone /compress API or drop-in OpenAI-compatible proxy -->
 ## Quickstart
 
 <!-- Standalone compression workflow: decouples prompt optimization from downstream LLM transport -->
