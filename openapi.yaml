@@ -65,6 +65,7 @@ paths:
       parameters:
         - $ref: "#/components/parameters/CurtlyMode"
         - $ref: "#/components/parameters/CompressInput"
+        # Output Brevity Governor controls response verbosity independently of input compression
         - name: X-Curtly-Brevity
           in: header
           schema: { type: string, enum: [lite, full, ultra, "off"] }
