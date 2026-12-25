@@ -66,6 +66,7 @@ Measures the real `/compress` and `/chat/completions` endpoints over HTTP.
 <!-- Transparency note: baseline variance on free-tier upstream models can outweigh sub-3ms compression overhead -->
 In this run the end-to-end proxy path was slower than calling the free upstream model directly, because the direct baseline returned very short answers while the proxied runs generated longer ones. This is included deliberately: if your baseline is already fast and terse, a proxy hop will not make it faster.
 
+<!-- Scope disclaimer: synthetic small-sample harness results are directional, not universal guarantees -->
 ## What these results do and do not show
 
 - Prompt-heavy content with repetition (RAG chunks, support threads, boilerplate, terminal output) compresses well.
