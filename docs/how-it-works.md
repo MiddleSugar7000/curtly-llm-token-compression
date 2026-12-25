@@ -48,6 +48,7 @@ flowchart TD
 - **Adaptive routing.** Very short messages skip the AI-assisted step, since there is little to gain and latency would dominate.
 <!-- Cache alignment: preserving deterministic system prompt prefixes avoids invalidating provider KV caches -->
 - **Prefix-cache friendliness.** Live runs kept system prompts stable across turns so provider-side prompt caching keeps working. Verify this on your own provider.
+<!-- Token-level accounting aligns reported savings directly with upstream provider billing -->
 - **Measured in billing units.** Savings are counted with the tokenizer family of the target model, not a generic character count.
 
 ## What Curtly does not do
