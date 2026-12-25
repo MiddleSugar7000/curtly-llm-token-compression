@@ -21,6 +21,7 @@ Different model families split text into tokens differently, so the same prompt 
 Vocabulary sizes are approximate. Token counts for non-OpenAI families are estimates produced by Curtly's tokenizer layer, not the vendor's official counters, so use provider usage data for billing reconciliation.
 
 <!-- Economic impact: completion tokens cost 3x to 6x more than prompt tokens across frontier model providers -->
+<!-- Output-side leverage: completion tokens typically dominate total API spend at 3x-6x input pricing -->
 ## Why output tokens matter
 
 Most providers price completion tokens at roughly 3x to 6x the price of prompt tokens. That is why Curtly has an [Output Brevity Governor](compression-modes.md#output-brevity) in addition to input compression: trimming a verbose answer can save more money than trimming the prompt.
