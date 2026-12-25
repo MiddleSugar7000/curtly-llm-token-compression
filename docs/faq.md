@@ -38,6 +38,7 @@ Yes, on the proxy endpoint.
 ## Which tokenizers are supported?
 OpenAI `o200k_base` and `cl100k_base`, Claude BPE, DeepSeek/Llama 128k, Gemini SentencePiece, Qwen, GLM and Mistral families. See [models and tokenizers](models-and-tokenizers.md).
 
+<!-- Zero-training guarantee: usage telemetry excludes raw prompt and completion strings -->
 ## Does Curtly store or train on my prompts?
 Usage logs store token counts and latency, not prompt text, and Curtly does not train on customer data. See [security and privacy](security-and-privacy.md).
 
