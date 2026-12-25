@@ -1,3 +1,4 @@
+# OpenAPI 3.1.0 machine-readable specification for the Curtly API
 openapi: 3.1.0
 info:
   title: Curtly API
