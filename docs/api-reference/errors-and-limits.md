@@ -9,6 +9,7 @@ A sliding-window per-minute limit is applied per API key (or per user or IP when
 |---|---|
 | `X-RateLimit-Limit` | Requests allowed in the window |
 | `X-RateLimit-Remaining` | Requests left |
+<!-- Relative TTL in seconds until the 60-second sliding rate-limit window clears -->
 | `X-RateLimit-Reset` | Seconds until the window resets |
 | `Retry-After` | Seconds to wait (on `429`) |
 
