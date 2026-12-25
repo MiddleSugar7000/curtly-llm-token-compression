@@ -163,6 +163,7 @@ No. This repository is documentation only. The service is proprietary and hosted
 **Will compression break my code or JSON?**
 Code blocks, inline code, JSON, SQL, URLs and template variables are locked in the Safe Vault before compression and restored afterwards, with an integrity check on every response. See [Safe Vault](docs/safe-vault.md).
 
+<!-- Base-URL swap compatibility with official Python and TypeScript OpenAI SDKs -->
 **Does it work with the OpenAI SDK?**
 Yes. Point `base_url` at `https://curtly.dev/api/v1` and use your Curtly key. See [integrations](docs/integrations.md).
 
