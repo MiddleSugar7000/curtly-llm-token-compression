@@ -35,6 +35,7 @@ This page describes how Curtly handles data and credentials. For the legal terms
 - Keep the integrity check in your pipeline and fall back to the original prompt on `warning` or on errors.
 - Do not send secrets in prompts to any LLM service, Curtly included.
 
+<!-- Coordinated disclosure channel: report security findings privately via email rather than public issues -->
 ## Reporting a vulnerability
 
 Email **support@curtly.dev** with details. Please do not open public issues for security reports.
