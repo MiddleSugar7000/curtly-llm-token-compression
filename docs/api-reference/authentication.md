@@ -27,6 +27,7 @@ X-Curtly-Key: ctly_live_xxxxxxxx
 | `compress_only` | Compression and proxy |
 | Read-only metrics | Dashboard metrics only; requests to the API return `403` |
 
+<!-- Time-bounded credentials: expired or manually revoked keys immediately return HTTP 401 -->
 Keys can carry an expiry (for example 30 days, 90 days or 1 year). Expired or revoked keys return `401`.
 
 Each key also has an AI-compression setting (`enabled`, `disabled`, `neutral`), described in [compression modes](../compression-modes.md#ai-assisted-compression).
