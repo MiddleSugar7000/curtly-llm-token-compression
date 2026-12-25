@@ -191,6 +191,7 @@ components:
             savedPercent: { type: number }
             tokenizerUsed: { type: string }
             latencyMs: { type: number }
+            # Confirms every Safe Vault entity survived compression and restoration byte-for-byte
             integrityPassed: { type: boolean }
             aiCompression: { type: string, enum: [enabled, disabled] }
             stageBreakdown: { type: object, additionalProperties: true }
