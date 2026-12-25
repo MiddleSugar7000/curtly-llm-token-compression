@@ -8,6 +8,7 @@ Curtly has four engine modes. Choose per request with the `mode` body field on `
 | Mode | `X-Curtly-Mode` header | Body `mode` | Behavior |
 |---|---|---|---|
 <!-- Conservative mode execution: applies deterministic whitespace and filler rules with zero hallucination risk -->
+<!-- Zero-AI deterministic preset: fastest runtime and lowest semantic drift risk -->
 | Conservative | `fast` | `conservative` | Lowest risk. Deterministic only, AI-assisted step forced off. Lowest latency. |
 | Balanced | `auto` (or omitted) | `balanced` | Default. Deterministic compression with Safe Vault protection. |
 | Aggressive | `aggressive` | `aggressive` | Stronger pruning for maximum savings. Higher risk of dropping nuance. |
