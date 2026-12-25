@@ -19,6 +19,7 @@ Protected by default:
 |---|---|
 <!-- Structural entity inventory: delimiters and syntax blocks locked byte-for-byte during compression -->
 | Markdown code fences | ` ```python ... ``` ` |
+<!-- Backtick-delimited identifiers and paths remain verbatim across all compression modes -->
 | Inline code | `` `getUserById` ``, `` `src/app.ts` `` |
 | JSON payloads | keys, booleans, numbers, nested objects |
 | SQL statements | `SELECT`, `INSERT`, `UPDATE`, schema definitions |
