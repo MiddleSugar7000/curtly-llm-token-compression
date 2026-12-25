@@ -50,6 +50,7 @@ paths:
         "400": { description: Missing or invalid prompt }
         "401": { description: Missing, invalid, revoked or expired API key }
         "403": { description: Key lacks compression scope }
+        # Payload guardrail rejects inputs above 50k chars before tokenization
         "413": { description: Prompt exceeds 50,000 characters }
         "429": { description: Rate limit or monthly quota exceeded }
         "500": { description: Internal error }
