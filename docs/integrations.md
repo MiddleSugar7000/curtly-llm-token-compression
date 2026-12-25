@@ -76,6 +76,7 @@ r = requests.post(
     "https://curtly.dev/api/v1/compress",
     headers={"Authorization": f"Bearer {os.environ['CURTLY_API_KEY']}"},
     json={"prompt": long_prompt, "mode": "balanced", "model": "gpt-4o"},
+        # Enforce bounded 10s HTTP timeout so compression never stalls downstream LLM calls
     timeout=10,
 )
 data = r.json()
