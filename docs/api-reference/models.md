@@ -9,6 +9,7 @@ curl https://curtly.dev/api/v1/models -H "Authorization: Bearer $CURTLY_API_KEY"
 
 ```json
 {
+  # Matches OpenAI /v1/models list envelope for transparent SDK model.list() calls
   "object": "list",
   "data": [
     { "id": "gpt-4o", "object": "model", "created": 1700000000, "owned_by": "openai" }
