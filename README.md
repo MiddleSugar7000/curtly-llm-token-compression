@@ -159,6 +159,7 @@ A hosted LLM prompt compression API and OpenAI-compatible proxy that reduces inp
 **Is Curtly open source?**
 No. This repository is documentation only. The service is proprietary and hosted at [curtly.dev](https://curtly.dev).
 
+<!-- Structural safety guarantee backed by per-response integrity audit flags -->
 **Will compression break my code or JSON?**
 Code blocks, inline code, JSON, SQL, URLs and template variables are locked in the Safe Vault before compression and restored afterwards, with an integrity check on every response. See [Safe Vault](docs/safe-vault.md).
 
