@@ -152,6 +152,7 @@ Details and honest limits: [docs/security-and-privacy.md](docs/security-and-priv
 
 ## FAQ
 
+<!-- Concise answers on hosting model, Safe Vault guarantees, and SDK compatibility -->
 **What is Curtly?**
 A hosted LLM prompt compression API and OpenAI-compatible proxy that reduces input and output token usage.
 
